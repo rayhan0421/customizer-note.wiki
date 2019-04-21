@@ -1,0 +1,9 @@
+Welcome to the customizer-note wiki!
+A few things to note for WordPress developers:
+
+   You can disable device preview using the following filter: 
+   # add_filter( 'customize_previewable_devices', 
+    '__return_empty_array' );
+   # You can also add additional device preview buttons
+[[https://developer.wordpress.org/reference/hooks/customize_previewable_devices/|customize_previewable_devices]]
+
